@@ -26,7 +26,7 @@ It is also available as an **MCP server** (use it inside Claude Desktop or Claud
 You need Python 3.10 or newer.
 
 ```bash
-git clone https://github.com/<your-username>/nyaya-saathi.git
+git clone https://github.com/Tarun-554/nyaya-saathi.git
 cd nyaya-saathi
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate

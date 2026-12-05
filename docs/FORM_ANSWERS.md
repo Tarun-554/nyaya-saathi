@@ -15,7 +15,7 @@ Lots of people in India, students included, sign rent agreements or get legal no
 Claude Code, Claude API, MCP, Skills
 
 **Repo link**
-https://github.com/<your-username>/nyaya-saathi
+https://github.com/Tarun-554/nyaya-saathi
 
 **Photos or video (optional)**
 Upload the four screenshots in `docs/screenshots/`. A 60 second screen recording works even better: open the app, pick the rent agreement sample, scroll through the risky clauses and the quote badges, then draft a reply. With your API key running, also upload a document and pick Hindi, which shows the multilingual part best.
