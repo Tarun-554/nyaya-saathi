@@ -1,0 +1,208 @@
+{
+  "document_type": "Rent agreement (11-month residential lease)",
+  "one_line": "A lease for a flat in BTM Layout, Bengaluru, at Rs 18,000 a month, with several clauses that heavily favour the landlord. Read before signing.",
+  "plain_summary": "Aarav is renting flat 302 at Sunrise Residency from Ramesh Iyer for 11 months starting 1 December 2026. Rent is Rs 18,000 a month plus Rs 2,500 maintenance, due by the 3rd. He must pay a deposit of Rs 1,80,000, which is ten months of rent, and Rs 36,000 of it will never come back. The landlord can end the deal with only 7 days' notice, but Aarav must pay rent for the whole 11 months if he leaves early. Aarav also has to pay for every repair, even structural ones, and disputes go to an arbitrator in Chennai picked by the landlord.",
+  "urgency": "act_this_week",
+  "urgency_reason": "The term starts on 1 December 2026. If not signed yet, this is the best time to negotiate, because changing terms after signing is much harder.",
+  "parties": [
+    {
+      "name": "Mr. Ramesh K. Iyer",
+      "role": "Landlord (called the Lessor)"
+    },
+    {
+      "name": "Mr. Aarav Mehta",
+      "role": "You, the tenant (called the Lessee)"
+    }
+  ],
+  "key_dates": [
+    {
+      "date": "1 December 2026",
+      "what_happens": "The tenancy starts.",
+      "is_deadline": false
+    },
+    {
+      "date": "3rd of every month",
+      "what_happens": "Rent is due. Each day late costs Rs 500.",
+      "is_deadline": true
+    },
+    {
+      "date": "31 July 2027 (3 months before the end)",
+      "what_happens": "Last day to give notice if you do not want the agreement to renew automatically with a 10% rent increase.",
+      "is_deadline": true
+    },
+    {
+      "date": "31 October 2027",
+      "what_happens": "The 11-month term ends.",
+      "is_deadline": false
+    }
+  ],
+  "money": [
+    {
+      "amount": "Rs 18,000 per month",
+      "what_for": "Rent"
+    },
+    {
+      "amount": "Rs 2,500 per month",
+      "what_for": "Society maintenance charge"
+    },
+    {
+      "amount": "Rs 1,80,000",
+      "what_for": "Security deposit (ten months of rent)"
+    },
+    {
+      "amount": "Rs 36,000",
+      "what_for": "Part of the deposit that is never refunded"
+    },
+    {
+      "amount": "Rs 18,000",
+      "what_for": "Painting charge cut from the deposit when you leave, whatever the flat's condition"
+    },
+    {
+      "amount": "Rs 500 per day",
+      "what_for": "Late fee on rent"
+    }
+  ],
+  "what_they_want": [
+    "Pay Rs 18,000 rent by the 3rd of every month, plus electricity, water and Rs 2,500 maintenance.",
+    "Pay a Rs 1,80,000 deposit.",
+    "Stay for at least 11 months or pay rent for the remaining months.",
+    "Pay for all repairs to the flat yourself.",
+    "No pets, no subletting and no overnight guests without written permission."
+  ],
+  "risk_flags": [
+    {
+      "title": "Landlord can evict you in 7 days",
+      "quote": "The Lessor may terminate this agreement at any time by giving 7 (seven) days' notice to the Lessee",
+      "severity": "high",
+      "explanation": "The landlord can tell you to leave with one week's notice, for any reason, at any time.",
+      "why_it_matters": "You could be forced to find a new flat in a week, mid-semester, while your deposit takes up to 90 days to come back.",
+      "what_to_do": "Ask for the same notice period on both sides, usually one or two months, and only after the lock-in ends."
+    },
+    {
+      "title": "One-sided lock-in with full penalty",
+      "quote": "If the Lessee vacates the premises before the expiry of the lock-in period for any reason whatsoever, the Lessee shall pay rent for the entire remaining lock-in period.",
+      "severity": "high",
+      "explanation": "If you leave early for any reason, you owe rent for every remaining month. The landlord has no lock-in at all.",
+      "why_it_matters": "Leaving after 2 months could cost you 9 months of rent, about Rs 1,62,000.",
+      "what_to_do": "Ask for a shorter lock-in (for example 3 to 6 months), a penalty of one or two months' rent at most, and the same lock-in for the landlord."
+    },
+    {
+      "title": "Deposit is ten months of rent",
+      "quote": "Rs. 1,80,000/- (Rupees One Lakh Eighty Thousand only), equal to ten months' rent",
+      "severity": "high",
+      "explanation": "Ten months' rent is a very large deposit. Bengaluru landlords often ask for a lot, but it is still a big amount of your money held without interest.",
+      "why_it_matters": "If there is a dispute, a large sum is stuck with the landlord. The central Model Tenancy Act, 2021 suggests at most two months' rent, but it applies only in states that have adopted it.",
+      "what_to_do": "Negotiate the deposit down, and get a signed receipt for whatever you pay."
+    },
+    {
+      "title": "Rs 36,000 of deposit never returned",
+      "quote": "Rs. 36,000/- shall be non-refundable towards maintenance and wear and tear",
+      "severity": "high",
+      "explanation": "Two months' rent is kept no matter how well you look after the flat.",
+      "why_it_matters": "This is extra rent in disguise. Normal wear and tear is usually the owner's cost.",
+      "what_to_do": "Ask for the deposit to be fully refundable, with deductions only for real damage, backed by bills."
+    },
+    {
+      "title": "Landlord alone decides deductions",
+      "quote": "after deducting any dues as decided by the Lessor",
+      "severity": "medium",
+      "explanation": "The landlord decides by himself how much to cut from your deposit.",
+      "why_it_matters": "There is no check on unfair deductions.",
+      "what_to_do": "Ask for deductions to be itemised with bills, and take dated photos and a video of the flat on the day you move in."
+    },
+    {
+      "title": "You pay even structural repairs",
+      "quote": "including electrical, plumbing, seepage and structural repairs, shall be carried out by the Lessee at his own cost",
+      "severity": "high",
+      "explanation": "You must pay for every repair, including problems with the building itself such as seepage or cracks.",
+      "why_it_matters": "Structural and seepage repairs can cost lakhs and are normally the owner's responsibility.",
+      "what_to_do": "Limit your share to small day-to-day repairs (for example up to Rs 1,000 each) and keep structural, seepage and major plumbing with the owner."
+    },
+    {
+      "title": "Rent can go up 15% anytime",
+      "quote": "increase the rent by up to 15% at any time during the term, at his sole discretion",
+      "severity": "medium",
+      "explanation": "The landlord can raise rent by 15% whenever he likes during the 11 months.",
+      "why_it_matters": "Your budget is not fixed even though you are locked in.",
+      "what_to_do": "Ask for the rent to stay fixed for the 11-month term."
+    },
+    {
+      "title": "Painting charge regardless of condition",
+      "quote": "one month's rent shall be deducted from the security deposit towards painting charges, irrespective of the condition of the premises",
+      "severity": "medium",
+      "explanation": "Rs 18,000 is cut from your deposit for painting even if the walls are fine.",
+      "why_it_matters": "Combined with the Rs 36,000 non-refundable part, you lose Rs 54,000 of your deposit for sure.",
+      "what_to_do": "Ask for painting to be charged only at actual cost, or remove this clause."
+    },
+    {
+      "title": "Entry without notice",
+      "quote": "entitled to enter and inspect the premises at any time without prior notice",
+      "severity": "medium",
+      "explanation": "The landlord or his agents can walk into your home whenever they want.",
+      "why_it_matters": "This affects your privacy and the safety of your things.",
+      "what_to_do": "Ask for 24 hours' notice before visits, at reasonable times, except emergencies."
+    },
+    {
+      "title": "Landlord picks arbitrator, in Chennai",
+      "quote": "referred to a sole arbitrator appointed by the Lessor, and the seat of arbitration shall be Chennai",
+      "severity": "high",
+      "explanation": "Any dispute is decided by a person the landlord chooses, in another city, and you give up going to court.",
+      "why_it_matters": "Fighting a deposit dispute in Chennai would cost more than it is worth. Indian courts have held that one side alone should not appoint the arbitrator.",
+      "what_to_do": "Ask for disputes to go to courts in Bengaluru, or an arbitrator chosen by both of you, seated in Bengaluru."
+    },
+    {
+      "title": "Automatic renewal with 10% rise",
+      "quote": "automatically renew for a further 11 months on the same terms with a 10% increase in rent unless the Lessee gives notice of 3 months before expiry",
+      "severity": "medium",
+      "explanation": "If you forget to give notice 3 months before the end, you are locked in for another 11 months at 10% more rent.",
+      "why_it_matters": "Missing one date could cost you another year of the same one-sided terms.",
+      "what_to_do": "Remove automatic renewal, or put a reminder for 31 July 2027 in your phone."
+    },
+    {
+      "title": "Rs 500 per day late fee",
+      "quote": "A late fee of Rs. 500/- per day shall be charged for every day of delay.",
+      "severity": "low",
+      "explanation": "Being 10 days late would cost Rs 5,000 on top of rent.",
+      "why_it_matters": "This is a steep penalty, about 2.8% of rent per day.",
+      "what_to_do": "Ask for a grace period of a few days and a fixed, smaller late fee."
+    }
+  ],
+  "laws_mentioned": [],
+  "your_options": [
+    "Negotiate before signing: ask for changes to clauses 3, 4, 5, 7, 8, 9 and 12. Many landlords accept some changes.",
+    "Sign as it is, but know you could lose at least Rs 54,000 of the deposit and face a large penalty if you leave early.",
+    "Walk away and look for a flat with fairer terms."
+  ],
+  "next_steps": [
+    {
+      "step": "Send the landlord a list of the changes you want (Nyaya Saathi can draft this).",
+      "by_when": "before signing"
+    },
+    {
+      "step": "Check the agreement is printed on stamp paper of the right value for Karnataka.",
+      "by_when": "before signing"
+    },
+    {
+      "step": "Pay the deposit by bank transfer, not cash, and get a signed receipt.",
+      "by_when": "when paying"
+    },
+    {
+      "step": "Take dated photos and a video of every room on move-in day and email them to the landlord.",
+      "by_when": "on move-in day"
+    },
+    {
+      "step": "Set a reminder for the renewal notice deadline.",
+      "by_when": "31 July 2027"
+    }
+  ],
+  "questions_for_a_lawyer": [
+    "Is the arbitration clause with a landlord-appointed arbitrator in Chennai enforceable against me?",
+    "Which deposit rules apply in Karnataka today?",
+    "What stamp duty is needed for an 11-month lease in Bengaluru?"
+  ],
+  "missing_or_unclear": [
+    "The agreement does not say who pays for repairs to appliances or fittings supplied by the landlord, or list them.",
+    "No inventory of furniture and fittings is attached.",
+    "Stamp paper value and registration are not mentioned."
+  ]
+}

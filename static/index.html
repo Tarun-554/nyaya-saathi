@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nyaya Saathi: understand legal notices in plain language</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚖️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600&display=swap">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">⚖️</span>
+        <div>
+          <div class="brand-name">Nyaya Saathi</div>
+          <div class="brand-tag">न्याय साथी · your companion for legal paperwork</div>
+        </div>
+      </div>
+      <span id="mode-badge" class="badge hidden">Demo mode</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>Got a legal notice or an agreement you don't understand?</h1>
+      <p>Upload it. Nyaya Saathi explains it in plain English or your language, finds the deadlines, flags risky clauses with the exact words, and helps you draft a reply.</p>
+    </section>
+
+    <section class="card" id="input-card">
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-tab="upload" role="tab">Upload a file</button>
+        <button class="tab" data-tab="paste" role="tab">Paste text</button>
+        <button class="tab" data-tab="sample" role="tab">Try a sample</button>
+      </div>
+
+      <div class="tab-panel" id="tab-upload">
+        <label class="drop" id="drop">
+          <input type="file" id="file" accept=".pdf,.png,.jpg,.jpeg,.webp,.txt" hidden>
+          <div class="drop-icon">📄</div>
+          <div><strong>Choose a PDF or a photo</strong> of the document, or drop it here</div>
+          <div class="muted small">PDF, JPG, PNG or TXT, up to 30 MB. A clear phone photo works.</div>
+          <div id="file-name" class="file-name"></div>
+        </label>
+      </div>
+
+      <div class="tab-panel hidden" id="tab-paste">
+        <textarea id="text" rows="10" placeholder="Paste the text of the notice, letter or agreement here..."></textarea>
+      </div>
+
+      <div class="tab-panel hidden" id="tab-sample">
+        <div id="samples" class="samples"></div>
+        <p class="muted small">All samples are fictional documents written for this demo.</p>
+      </div>
+
+      <div class="controls">
+        <label class="lang">Explain in
+          <select id="lang"></select>
+        </label>
+        <button id="analyze" class="primary">Explain this document</button>
+      </div>
+      <p class="privacy muted small">Your document is sent to Claude to be analysed and kept only in this server's memory, never saved to disk.</p>
+    </section>
+
+    <section id="loading" class="card loading hidden">
+      <div class="spinner"></div>
+      <div>
+        <strong>Reading your document carefully…</strong>
+        <div class="muted small">Claude is checking every clause, deadline and amount. This can take up to a minute.</div>
+      </div>
+    </section>
+
+    <section id="error" class="card error hidden"></section>
+
+    <section id="results" class="hidden">
+      <div id="urgency" class="urgency"></div>
+
+      <div class="card">
+        <div class="doc-type" id="doc-type"></div>
+        <h2 id="one-line"></h2>
+        <p id="summary" class="summary"></p>
+        <div class="grid2">
+          <div>
+            <h3>Who's involved</h3>
+            <ul id="parties" class="plain"></ul>
+          </div>
+          <div>
+            <h3>Money</h3>
+            <ul id="money" class="plain"></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Key dates</h3>
+        <ol id="dates" class="timeline"></ol>
+      </div>
+
+      <div class="card">
+        <h3>What they want from you</h3>
+        <ul id="wants"></ul>
+      </div>
+
+      <div class="card">
+        <div class="flags-head">
+          <h3>Risky clauses <span id="flag-count" class="count"></span></h3>
+          <div class="legend"><span class="sev high">High</span><span class="sev medium">Medium</span><span class="sev low">Low</span></div>
+        </div>
+        <div id="flags"></div>
+      </div>
+
+      <div class="grid2">
+        <div class="card">
+          <h3>Your options</h3>
+          <ul id="options"></ul>
+        </div>
+        <div class="card">
+          <h3>Next steps</h3>
+          <ol id="steps" class="checklist"></ol>
+        </div>
+      </div>
+
+      <div class="grid2">
+        <div class="card" id="laws-card">
+          <h3>Laws mentioned</h3>
+          <ul id="laws" class="plain"></ul>
+        </div>
+        <div class="card">
+          <h3>Questions to ask a lawyer</h3>
+          <ul id="lawyer"></ul>
+        </div>
+      </div>
+
+      <div class="card" id="missing-card">
+        <h3>Missing or unclear</h3>
+        <ul id="missing"></ul>
+      </div>
+
+      <div class="card">
+        <h3>💬 Ask a follow-up question</h3>
+        <div id="chat" class="chat"></div>
+        <form id="ask-form" class="ask-form">
+          <input id="question" placeholder="e.g. Can the landlord really keep Rs 36,000 of my deposit?" autocomplete="off">
+          <button class="primary" type="submit">Ask</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <h3>✉️ Draft a reply</h3>
+        <p class="muted">Tell Nyaya Saathi your side of the story and what you want. It writes a polite, firm reply you can edit.</p>
+        <textarea id="my-side" rows="4" placeholder="e.g. I want a 2-month lock-in, a fully refundable deposit and courts in Bengaluru."></textarea>
+        <button id="reply-btn" class="primary">Draft my reply</button>
+        <div id="reply" class="reply hidden">
+          <div class="reply-head">
+            <strong id="reply-subject"></strong>
+            <button id="copy-reply" class="ghost">Copy</button>
+          </div>
+          <pre id="reply-body"></pre>
+          <h4>Before you send</h4>
+          <ul id="reply-notes"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p><strong>Nyaya Saathi is not a lawyer and this is not legal advice.</strong> For court summons, criminal complaints or large amounts, talk to a lawyer. Free legal aid is available from your District Legal Services Authority: call the NALSA helpline <strong>15100</strong>.</p>
+    <p class="muted small">Built with Claude. Model: <span id="model-name"></span></p>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

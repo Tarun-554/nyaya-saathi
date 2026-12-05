@@ -1,0 +1,140 @@
+{
+  "document_type": "Education loan overdue reminder and recovery threat",
+  "one_line": "The lender says four EMIs are unpaid and demands Rs 49,628 within 7 days, and threatens steps that go beyond fair collection rules.",
+  "plain_summary": "Priya's education loan EMIs for August to November 2026 are unpaid, and the lender wants Rs 49,628 within 7 days, which includes penalties and charges. If she does not pay, they say they will report her to credit bureaus, demand the whole Rs 4,62,300 at once, and file legal action against her and her father. They also threaten to tell her employer, relatives and references, which RBI's rules for recovery agents do not allow. Some of the charges may also be more than her loan agreement permits. Missing EMIs is serious for her credit score, but she has options, including asking for restructuring.",
+  "urgency": "act_this_week",
+  "urgency_reason": "They give 7 days, and an unpaid loan for over 90 days can be marked as a bad loan, which hurts the credit score for years.",
+  "parties": [
+    {
+      "name": "Sahyadri Cooperative Finance Ltd.",
+      "role": "The lender"
+    },
+    {
+      "name": "Ms. Priya Nair",
+      "role": "You, the borrower"
+    },
+    {
+      "name": "Mr. Mohan Nair",
+      "role": "Your father, the co-applicant, who is also responsible for the loan"
+    }
+  ],
+  "key_dates": [
+    {
+      "date": "28 November 2026",
+      "what_happens": "Date of the letter.",
+      "is_deadline": false
+    },
+    {
+      "date": "5 December 2026 (7 days from the letter)",
+      "what_happens": "Deadline they set to pay Rs 49,628.",
+      "is_deadline": true
+    }
+  ],
+  "money": [
+    {
+      "amount": "Rs 39,400",
+      "what_for": "Four unpaid EMIs of Rs 9,850"
+    },
+    {
+      "amount": "Rs 4,728",
+      "what_for": "Penal charges at 3% per month"
+    },
+    {
+      "amount": "Rs 3,000",
+      "what_for": "Bounce charges"
+    },
+    {
+      "amount": "Rs 2,500",
+      "what_for": "Collection visit charges"
+    },
+    {
+      "amount": "Rs 49,628",
+      "what_for": "Total they demand now"
+    },
+    {
+      "amount": "Rs 4,62,300",
+      "what_for": "Whole loan they say they will recall"
+    }
+  ],
+  "what_they_want": [
+    "Pay Rs 49,628 within 7 days.",
+    "Share payment proof if already paid."
+  ],
+  "risk_flags": [
+    {
+      "title": "Threat to tell employer and relatives",
+      "quote": "will contact your employer, relatives and references to inform them about your default",
+      "severity": "high",
+      "explanation": "They threaten to shame you by telling people around you about the loan.",
+      "why_it_matters": "RBI's rules for lenders and recovery agents say they must not harass or humiliate borrowers or intrude on the privacy of family, referees and friends.",
+      "what_to_do": "Reply in writing that you object to this. If it happens, complain to the lender, and then to the RBI Ombudsman at cms.rbi.org.in if the lender is RBI regulated."
+    },
+    {
+      "title": "Police complaint threat",
+      "quote": "police complaint may be filed",
+      "severity": "medium",
+      "explanation": "They hint that not paying a loan is a police matter.",
+      "why_it_matters": "Not being able to pay a loan is usually a civil matter, not a crime. This line is likely meant to scare you.",
+      "what_to_do": "Do not panic. Keep the letter as evidence and ask a lawyer if anyone actually contacts the police."
+    },
+    {
+      "title": "High penal charges",
+      "quote": "Penal charges @ 3% per month on overdue",
+      "severity": "medium",
+      "explanation": "3% per month is about 36% per year on overdue amounts.",
+      "why_it_matters": "RBI's rules say penal charges must be reasonable, disclosed in the loan agreement, and not added on top as compound interest.",
+      "what_to_do": "Check your loan agreement for the agreed penal rate. Ask the lender in writing for a full statement of account."
+    },
+    {
+      "title": "Collection visit charge",
+      "quote": "Collection visit charges:                  Rs. 2,500",
+      "severity": "low",
+      "explanation": "They charge you for their agent's visits.",
+      "why_it_matters": "This is allowed only if your loan agreement says so.",
+      "what_to_do": "Ask which clause of your agreement allows it."
+    },
+    {
+      "title": "Very short 7 day deadline",
+      "quote": "pay the total amount within 7 days of this letter",
+      "severity": "medium",
+      "explanation": "Seven days is short for arranging nearly Rs 50,000.",
+      "why_it_matters": "It pushes you to pay without checking the charges.",
+      "what_to_do": "Pay the EMIs you can, and write asking for a full statement and a restructuring option."
+    }
+  ],
+  "laws_mentioned": [],
+  "your_options": [
+    "Pay the overdue amount if you can, and ask in writing for a statement showing it is cleared.",
+    "Ask for restructuring or a moratorium. The letter itself invites this. Explain your situation, such as no job yet after studies.",
+    "Dispute charges that your loan agreement does not allow.",
+    "Complain about harassment to the lender's grievance officer, then to the RBI Ombudsman if it is not fixed in 30 days.",
+    "Ignoring it is the worst option: the loan may be marked as a bad loan and your and your father's credit scores will suffer."
+  ],
+  "next_steps": [
+    {
+      "step": "Find your loan agreement and check the EMI, penal charge and fees clauses.",
+      "by_when": "today"
+    },
+    {
+      "step": "Write to the lender asking for a statement of account and a restructuring option, and object to contact with your employer and relatives.",
+      "by_when": "within 7 days"
+    },
+    {
+      "step": "Pay whatever EMIs you can, by bank transfer, and keep proof.",
+      "by_when": "as soon as possible"
+    },
+    {
+      "step": "Keep a record of every call and visit from recovery agents (date, time, name, what was said).",
+      "by_when": "from now on"
+    }
+  ],
+  "questions_for_a_lawyer": [
+    "Is this lender regulated by RBI, and which complaint route applies?",
+    "Are the penal and collection charges allowed under my loan agreement?",
+    "What can the lender do against my father as co-applicant?"
+  ],
+  "missing_or_unclear": [
+    "The letter does not show interest rate, how penal charges were calculated, or a statement of account.",
+    "It does not name the grievance officer or give a phone number."
+  ]
+}

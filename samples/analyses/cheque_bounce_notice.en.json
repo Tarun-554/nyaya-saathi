@@ -1,0 +1,138 @@
+{
+  "document_type": "Cheque bounce legal notice (Section 138, Negotiable Instruments Act)",
+  "one_line": "A lawyer for Narmada Electronics demands Rs 2,40,000 within 15 days of receiving this notice, or they will file a criminal case for a bounced cheque.",
+  "plain_summary": "Sunil Verma's cheque for Rs 2,40,000 to his supplier bounced because there was not enough money in the account. The supplier's lawyer has sent this formal notice, which is the step the law requires before a criminal complaint. Sunil has 15 days from the day he received the notice to pay. If he does not, the supplier can file a criminal case, which can lead to a fine of up to twice the cheque amount or jail of up to two years. This is serious, but paying within the 15 days ends the criminal route.",
+  "urgency": "act_today",
+  "urgency_reason": "The 15 days start from the day the notice was received, not the date on it. A criminal complaint can be filed soon after they end.",
+  "parties": [
+    {
+      "name": "M/s Narmada Electronics Distributors",
+      "role": "The supplier who received the bounced cheque"
+    },
+    {
+      "name": "Adv. Pooja Saxena",
+      "role": "The supplier's lawyer who sent the notice"
+    },
+    {
+      "name": "Mr. Sunil Verma, Verma Mobile Point",
+      "role": "You, who issued the cheque"
+    }
+  ],
+  "key_dates": [
+    {
+      "date": "5 October 2026",
+      "what_happens": "Date on the cheque.",
+      "is_deadline": false
+    },
+    {
+      "date": "10 November 2026",
+      "what_happens": "The bank returned the cheque unpaid (funds insufficient).",
+      "is_deadline": false
+    },
+    {
+      "date": "20 November 2026",
+      "what_happens": "Date of the notice.",
+      "is_deadline": false
+    },
+    {
+      "date": "15 days from the day you received the notice",
+      "what_happens": "Last day to pay Rs 2,40,000 and avoid a criminal complaint. Write down the date you received it and keep the envelope.",
+      "is_deadline": true
+    }
+  ],
+  "money": [
+    {
+      "amount": "Rs 2,40,000",
+      "what_for": "The cheque amount they demand"
+    },
+    {
+      "amount": "Rs 5,500",
+      "what_for": "Cost of the notice, which they ask you to pay"
+    },
+    {
+      "amount": "24% per year",
+      "what_for": "Interest they say they will claim in a civil case"
+    }
+  ],
+  "what_they_want": [
+    "Pay Rs 2,40,000 within 15 days of receiving the notice.",
+    "Pay Rs 5,500 as the cost of the notice."
+  ],
+  "risk_flags": [
+    {
+      "title": "Criminal case after 15 days",
+      "quote": "failing which my client shall be constrained to file a criminal complaint against you under Section 138 read with Section 142",
+      "severity": "high",
+      "explanation": "If you do not pay within 15 days, they can file a criminal case for the bounced cheque.",
+      "why_it_matters": "The punishment can be up to two years' jail, a fine up to twice the cheque amount, or both. The court can also order you to pay up to 20% of the amount as interim compensation during the case.",
+      "what_to_do": "Pay within 15 days if you owe the money, by a method that leaves proof, and get a written receipt. If you cannot pay in full, contact them quickly to agree a settlement in writing."
+    },
+    {
+      "title": "24% interest claim",
+      "quote": "interest at 24% per annum",
+      "severity": "medium",
+      "explanation": "They say they will also sue for the money with 24% yearly interest.",
+      "why_it_matters": "24% is high. Whether it can be charged depends on your invoices or agreement with the supplier.",
+      "what_to_do": "Check your purchase invoices for any interest term. Ask a lawyer before agreeing to pay interest."
+    },
+    {
+      "title": "Demand for notice costs",
+      "quote": "You are also liable to pay Rs. 5,500/- towards the cost of this notice.",
+      "severity": "low",
+      "explanation": "They want you to pay their lawyer's fee for the notice.",
+      "why_it_matters": "Section 138 is about the cheque amount. Paying the cheque amount within 15 days is what avoids the criminal case.",
+      "what_to_do": "Focus on the cheque amount. You can negotiate the notice cost."
+    },
+    {
+      "title": "Ledger amount you should check",
+      "quote": "as per the ledger maintained by my client, a sum of Rs. 2,40,000/-",
+      "severity": "medium",
+      "explanation": "The amount is based on the supplier's own records.",
+      "why_it_matters": "If you had already paid part, returned stock, or the cheque was given as security, that changes your position.",
+      "what_to_do": "Compare with your own records and bank statements now. If the amount is wrong, reply in writing within the 15 days."
+    }
+  ],
+  "laws_mentioned": [
+    {
+      "name": "Section 138, Negotiable Instruments Act, 1881",
+      "plain_meaning": "Makes it an offence when a cheque given to pay a debt bounces and the person does not pay within 15 days of getting a notice."
+    },
+    {
+      "name": "Section 142, Negotiable Instruments Act, 1881",
+      "plain_meaning": "Sets out how and where the complaint for a bounced cheque is filed."
+    }
+  ],
+  "your_options": [
+    "Pay Rs 2,40,000 within 15 days with proof (bank transfer or demand draft) and get a written receipt and a letter saying the matter is closed. This ends the criminal route.",
+    "Negotiate: offer instalments, and get the agreement in writing signed by the supplier.",
+    "If you dispute the debt (for example the cheque was only security or the amount is wrong), send a written reply within 15 days with the facts, preferably through a lawyer.",
+    "Ignore it: they will likely file a criminal complaint, and you will have to appear in court."
+  ],
+  "next_steps": [
+    {
+      "step": "Write down the date you received the notice and keep the envelope.",
+      "by_when": "today"
+    },
+    {
+      "step": "Check your own records of purchases, payments and returns with this supplier.",
+      "by_when": "within 2 to 3 days"
+    },
+    {
+      "step": "Decide to pay, negotiate or reply, and act on it.",
+      "by_when": "well before the 15 days end"
+    },
+    {
+      "step": "Speak to a lawyer or call the free legal aid helpline 15100, because this can become a criminal case.",
+      "by_when": "as soon as possible"
+    }
+  ],
+  "questions_for_a_lawyer": [
+    "Was this notice sent within 30 days of the cheque being returned, as the law requires?",
+    "If I pay part now, does that protect me from the criminal case?",
+    "Can they claim 24% interest without a written agreement on interest?"
+  ],
+  "missing_or_unclear": [
+    "The notice does not attach the return memo or ledger statement. You can ask for copies.",
+    "It does not give bank details or an address for making the payment."
+  ]
+}
